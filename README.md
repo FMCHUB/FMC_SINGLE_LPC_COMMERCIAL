@@ -31,5 +31,5 @@ Single Width FMC Template (Commercial grade). The template is in accordance with
 
 Designed with Altium Designer 17 and [Lib_Altium](https://github.com/FMCHUB/Lib_Altium), see [Wiki](https://github.com/FMCHUB/FMC_SINGLE_LPC_COMMERCIAL/wiki) for more information.
 
-VISIT THE INCREDIBLE [FMCHUB](http://www.fmchub.com/)!
+VISIT THE INCREDIBLE [FMCHUB](https://www.iamelectronic.com/knowledge/fmc/)!
 
